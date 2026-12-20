@@ -22,7 +22,7 @@ class Harnbay < Formula
   homepage "https://github.com/yuri-karpovich/harnbay"
   url "${TARBALL_URL}"
   sha256 "${SHA256}"
-  head "https://github.com/yuri-karpovich/harnbay.git", branch: "main"
+  head "https://github.com/yuri-karpovich/harnbay.git", branch: "master"
   license "MIT"
 
   depends_on "python3"

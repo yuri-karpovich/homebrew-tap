@@ -1,8 +1,8 @@
 class Harnbay < Formula
   desc "Per-directory MCP, plugin, skill, and rule manager for AI coding agents"
   homepage "https://github.com/yuri-karpovich/harnbay"
-  url "https://github.com/yuri-karpovich/harnbay/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "12c67127c5c655336b8ec37a3b8e53ccd9a6735ab5a6c649244fbfc7857a5f63"
+  url "https://github.com/yuri-karpovich/harnbay/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "482590fde6c2d1363af14ca81130d93fdf737fd4805c34be5c24cea978395744"
   head "https://github.com/yuri-karpovich/harnbay.git", branch: "main"
   license "MIT"
 
